@@ -1,0 +1,799 @@
+{
+  "n_samples": 479,
+  "feature_columns": [
+    "temperature",
+    "humidity",
+    "light",
+    "motion",
+    "temp_mean_30m",
+    "hum_mean_30m",
+    "light_mean_30m",
+    "motion_sum_30m",
+    "hour",
+    "dow",
+    "hour_sin",
+    "hour_cos",
+    "temperature_sensor_lag1",
+    "temperature_sensor_lag2",
+    "temperature_sensor_lag3",
+    "humidity_sensor_lag1",
+    "humidity_sensor_lag2",
+    "humidity_sensor_lag3",
+    "light_sensor_lag1",
+    "light_sensor_lag2",
+    "light_sensor_lag3",
+    "motion_sensor_lag1",
+    "motion_sensor_lag2",
+    "motion_sensor_lag3",
+    "light_delta_30m",
+    "temp_delta_30m",
+    "is_bright",
+    "is_dark",
+    "motion_recent",
+    "is_night",
+    "is_weekend",
+    "hot_or_humid",
+    "cool_and_dry"
+  ],
+  "best": {
+    "led": {
+      "k": 13,
+      "weights": "distance",
+      "metric": "manhattan",
+      "f1_macro": 0.7898139955429414,
+      "acc": 0.8403361344537815,
+      "th_med": 0.42000000000000004,
+      "th_std": 0.10873004286866729
+    },
+    "fan": {
+      "k": 13,
+      "weights": "distance",
+      "metric": "euclidean",
+      "f1_macro": 0.7563977488180095,
+      "acc": 0.7759103641456583,
+      "th_med": 0.4,
+      "th_std": 0.018856180831641284
+    }
+  },
+  "ctx_thresholds": {
+    "led": {
+      "night": 0.2,
+      "day": 0.2,
+      "hot_humid": 0.2,
+      "normal": 0.2
+    },
+    "fan": {
+      "night": 0.2,
+      "day": 0.2,
+      "hot_humid": 0.2,
+      "normal": 0.2
+    }
+  },
+  "cv": {
+    "led": [
+      {
+        "k": 1,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.6958543546367612,
+        "acc": 0.7983193277310926,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 1,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7090954760857956,
+        "acc": 0.8123249299719889,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 1,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.6958543546367612,
+        "acc": 0.7983193277310926,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 1,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7090954760857956,
+        "acc": 0.8123249299719889,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 2,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7555988362434597,
+        "acc": 0.8123249299719887,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 2,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7362343406948212,
+        "acc": 0.7983193277310926,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 2,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7704338209108345,
+        "acc": 0.8291316526610645,
+        "th_med": 0.44000000000000006,
+        "th_std": 0.02494438257849294
+      },
+      {
+        "k": 2,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7582609944928159,
+        "acc": 0.823529411764706,
+        "th_med": 0.48000000000000004,
+        "th_std": 0.13199326582148888
+      },
+      {
+        "k": 3,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.755602578522601,
+        "acc": 0.7983193277310924,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 3,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7557842062354165,
+        "acc": 0.7955182072829131,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 3,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7568851831559192,
+        "acc": 0.8011204481792716,
+        "th_med": 0.2,
+        "th_std": 0.04714045207910319
+      },
+      {
+        "k": 3,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7557842062354165,
+        "acc": 0.7955182072829131,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 4,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7578905884751229,
+        "acc": 0.8039215686274511,
+        "th_med": 0.2,
+        "th_std": 0.0282842712474619
+      },
+      {
+        "k": 4,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7425149331239446,
+        "acc": 0.7815126050420168,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 4,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7747472159893173,
+        "acc": 0.8151260504201682,
+        "th_med": 0.24000000000000002,
+        "th_std": 0.024944382578492942
+      },
+      {
+        "k": 4,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7511810538797487,
+        "acc": 0.8011204481792716,
+        "th_med": 0.26,
+        "th_std": 0.0339934634239519
+      },
+      {
+        "k": 5,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7707395574238554,
+        "acc": 0.8207282913165267,
+        "th_med": 0.22000000000000003,
+        "th_std": 0.0993310961716756
+      },
+      {
+        "k": 5,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7489748671155102,
+        "acc": 0.7843137254901961,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 5,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.77136508737481,
+        "acc": 0.8207282913165267,
+        "th_med": 0.38000000000000006,
+        "th_std": 0.08993825042154695
+      },
+      {
+        "k": 5,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7502967677155151,
+        "acc": 0.8095238095238096,
+        "th_med": 0.4,
+        "th_std": 0.09568466729604884
+      },
+      {
+        "k": 7,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7754106910248644,
+        "acc": 0.8207282913165267,
+        "th_med": 0.30000000000000004,
+        "th_std": 0.04714045207910319
+      },
+      {
+        "k": 7,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7489038651355386,
+        "acc": 0.8067226890756302,
+        "th_med": 0.30000000000000004,
+        "th_std": 0.09843215373488935
+      },
+      {
+        "k": 7,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7800708379311535,
+        "acc": 0.823529411764706,
+        "th_med": 0.32000000000000006,
+        "th_std": 0.0618241233033047
+      },
+      {
+        "k": 7,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7571321283695864,
+        "acc": 0.7955182072829131,
+        "th_med": 0.26,
+        "th_std": 0.0339934634239519
+      },
+      {
+        "k": 9,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7609450914721533,
+        "acc": 0.7955182072829131,
+        "th_med": 0.2,
+        "th_std": 0.018856180831641273
+      },
+      {
+        "k": 9,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7635022012030473,
+        "acc": 0.8123249299719887,
+        "th_med": 0.34,
+        "th_std": 0.06599663291074444
+      },
+      {
+        "k": 9,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7729528924909728,
+        "acc": 0.823529411764706,
+        "th_med": 0.24000000000000002,
+        "th_std": 0.11430952132988167
+      },
+      {
+        "k": 9,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7679783795680959,
+        "acc": 0.815126050420168,
+        "th_med": 0.36000000000000004,
+        "th_std": 0.08640987597877148
+      },
+      {
+        "k": 11,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7557791789818941,
+        "acc": 0.8123249299719887,
+        "th_med": 0.38000000000000006,
+        "th_std": 0.08485281374238572
+      },
+      {
+        "k": 11,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7656032686758815,
+        "acc": 0.8179271708683472,
+        "th_med": 0.38000000000000006,
+        "th_std": 0.08485281374238572
+      },
+      {
+        "k": 11,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7572201374596874,
+        "acc": 0.8095238095238094,
+        "th_med": 0.36000000000000004,
+        "th_std": 0.049888765156985884
+      },
+      {
+        "k": 11,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.769604337178906,
+        "acc": 0.8235294117647057,
+        "th_med": 0.42000000000000004,
+        "th_std": 0.11430952132988167
+      },
+      {
+        "k": 13,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7564064751084464,
+        "acc": 0.7899159663865546,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 13,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7866585295755462,
+        "acc": 0.8375350140056023,
+        "th_med": 0.4,
+        "th_std": 0.09428090415820635
+      },
+      {
+        "k": 13,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7668767225501053,
+        "acc": 0.8151260504201682,
+        "th_med": 0.2,
+        "th_std": 0.12256517540566828
+      },
+      {
+        "k": 13,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7898139955429414,
+        "acc": 0.8403361344537815,
+        "th_med": 0.42000000000000004,
+        "th_std": 0.10873004286866729
+      },
+      {
+        "k": 15,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7706306601626798,
+        "acc": 0.8319327731092437,
+        "th_med": 0.42000000000000004,
+        "th_std": 0.11115554667022046
+      },
+      {
+        "k": 15,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7771949630727923,
+        "acc": 0.8207282913165267,
+        "th_med": 0.34,
+        "th_std": 0.09092121131323906
+      },
+      {
+        "k": 15,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7798342482911685,
+        "acc": 0.8487394957983193,
+        "th_med": 0.4600000000000001,
+        "th_std": 0.1296148139681572
+      },
+      {
+        "k": 15,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7771949630727923,
+        "acc": 0.8207282913165267,
+        "th_med": 0.36000000000000004,
+        "th_std": 0.09285592184789415
+      }
+    ],
+    "fan": [
+      {
+        "k": 1,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.6813253817348089,
+        "acc": 0.7226890756302521,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 1,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.6853513420841751,
+        "acc": 0.7338935574229692,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 1,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.6813253817348089,
+        "acc": 0.7226890756302521,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 1,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.6853513420841751,
+        "acc": 0.7338935574229692,
+        "th_med": 0.2,
+        "th_std": 2.7755575615628914e-17
+      },
+      {
+        "k": 2,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.6896897812567205,
+        "acc": 0.7310924369747899,
+        "th_med": 0.2,
+        "th_std": 0.15084944665313013
+      },
+      {
+        "k": 2,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7018073176653514,
+        "acc": 0.7591036414565826,
+        "th_med": 0.52,
+        "th_std": 0.15084944665313013
+      },
+      {
+        "k": 2,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7072283934596898,
+        "acc": 0.7338935574229692,
+        "th_med": 0.48000000000000004,
+        "th_std": 0.14236104336041747
+      },
+      {
+        "k": 2,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7198870355287786,
+        "acc": 0.7619047619047619,
+        "th_med": 0.5,
+        "th_std": 0.04898979485566356
+      },
+      {
+        "k": 3,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7076541577968815,
+        "acc": 0.7394957983193278,
+        "th_med": 0.34,
+        "th_std": 0.06599663291074444
+      },
+      {
+        "k": 3,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.6862772302082965,
+        "acc": 0.7198879551820728,
+        "th_med": 0.34,
+        "th_std": 0.06599663291074444
+      },
+      {
+        "k": 3,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7155366924879765,
+        "acc": 0.7507002801120448,
+        "th_med": 0.54,
+        "th_std": 0.1517307556898806
+      },
+      {
+        "k": 3,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.718635718647524,
+        "acc": 0.7535014005602241,
+        "th_med": 0.34,
+        "th_std": 0.1651934892448516
+      },
+      {
+        "k": 4,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7003056766100245,
+        "acc": 0.7366946778711485,
+        "th_med": 0.26,
+        "th_std": 0.13888444437333108
+      },
+      {
+        "k": 4,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.690021881461802,
+        "acc": 0.7142857142857143,
+        "th_med": 0.2,
+        "th_std": 0.15084944665313013
+      },
+      {
+        "k": 4,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7222449501087352,
+        "acc": 0.7675070028011204,
+        "th_med": 0.5,
+        "th_std": 0.032659863237109024
+      },
+      {
+        "k": 4,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7013229372681277,
+        "acc": 0.7226890756302522,
+        "th_med": 0.22000000000000003,
+        "th_std": 0.1557776192739723
+      },
+      {
+        "k": 5,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.709820570140014,
+        "acc": 0.7282913165266107,
+        "th_med": 0.22000000000000003,
+        "th_std": 0.0993310961716756
+      },
+      {
+        "k": 5,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7063748171333311,
+        "acc": 0.7450980392156863,
+        "th_med": 0.42000000000000004,
+        "th_std": 0.09428090415820634
+      },
+      {
+        "k": 5,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7179083186877647,
+        "acc": 0.7507002801120448,
+        "th_med": 0.44000000000000006,
+        "th_std": 0.0410960933531265
+      },
+      {
+        "k": 5,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7212756904679395,
+        "acc": 0.7563025210084033,
+        "th_med": 0.44000000000000006,
+        "th_std": 0.1407914138796192
+      },
+      {
+        "k": 7,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7235827298520251,
+        "acc": 0.7619047619047619,
+        "th_med": 0.44000000000000006,
+        "th_std": 0.06599663291074444
+      },
+      {
+        "k": 7,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7189998999708426,
+        "acc": 0.7507002801120448,
+        "th_med": 0.30000000000000004,
+        "th_std": 0.06599663291074444
+      },
+      {
+        "k": 7,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7352929654089969,
+        "acc": 0.7703081232492996,
+        "th_med": 0.4600000000000001,
+        "th_std": 0.06599663291074444
+      },
+      {
+        "k": 7,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7259397545643654,
+        "acc": 0.7619047619047619,
+        "th_med": 0.34,
+        "th_std": 0.1236482466066094
+      },
+      {
+        "k": 9,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7341112502910695,
+        "acc": 0.7619047619047619,
+        "th_med": 0.34,
+        "th_std": 0.056568542494923824
+      },
+      {
+        "k": 9,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7412646466114762,
+        "acc": 0.7787114845938375,
+        "th_med": 0.4600000000000001,
+        "th_std": 0.05656854249492383
+      },
+      {
+        "k": 9,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7408432971099024,
+        "acc": 0.7759103641456582,
+        "th_med": 0.4600000000000001,
+        "th_std": 0.08219218670625303
+      },
+      {
+        "k": 9,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7560424406169087,
+        "acc": 0.7871148459383753,
+        "th_med": 0.4600000000000001,
+        "th_std": 0.07118052168020873
+      },
+      {
+        "k": 11,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7406751112737028,
+        "acc": 0.7591036414565826,
+        "th_med": 0.38000000000000006,
+        "th_std": 0.0
+      },
+      {
+        "k": 11,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7426689444600553,
+        "acc": 0.7619047619047619,
+        "th_med": 0.38000000000000006,
+        "th_std": 0.04714045207910318
+      },
+      {
+        "k": 11,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7476784156831338,
+        "acc": 0.7647058823529411,
+        "th_med": 0.38000000000000006,
+        "th_std": 0.02494438257849294
+      },
+      {
+        "k": 11,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7489024754866417,
+        "acc": 0.7619047619047619,
+        "th_med": 0.30000000000000004,
+        "th_std": 0.043204937989385746
+      },
+      {
+        "k": 13,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7489655791150779,
+        "acc": 0.7647058823529411,
+        "th_med": 0.4,
+        "th_std": 0.03771236166328251
+      },
+      {
+        "k": 13,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7365538273212259,
+        "acc": 0.7619047619047619,
+        "th_med": 0.4,
+        "th_std": 0.06531972647421808
+      },
+      {
+        "k": 13,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7563977488180095,
+        "acc": 0.7759103641456583,
+        "th_med": 0.4,
+        "th_std": 0.018856180831641284
+      },
+      {
+        "k": 13,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.749700859994524,
+        "acc": 0.7703081232492996,
+        "th_med": 0.36000000000000004,
+        "th_std": 0.06182412330330469
+      },
+      {
+        "k": 15,
+        "weights": "uniform",
+        "metric": "euclidean",
+        "f1_macro": 0.7375612952390265,
+        "acc": 0.7535014005602241,
+        "th_med": 0.34,
+        "th_std": 0.05734883511361752
+      },
+      {
+        "k": 15,
+        "weights": "uniform",
+        "metric": "manhattan",
+        "f1_macro": 0.7386511536996796,
+        "acc": 0.7591036414565826,
+        "th_med": 0.42000000000000004,
+        "th_std": 0.03771236166328254
+      },
+      {
+        "k": 15,
+        "weights": "distance",
+        "metric": "euclidean",
+        "f1_macro": 0.7421324025767281,
+        "acc": 0.7647058823529411,
+        "th_med": 0.42000000000000004,
+        "th_std": 0.06599663291074442
+      },
+      {
+        "k": 15,
+        "weights": "distance",
+        "metric": "manhattan",
+        "f1_macro": 0.7446156780856068,
+        "acc": 0.7759103641456582,
+        "th_med": 0.48000000000000004,
+        "th_std": 0.03399346342395188
+      }
+    ]
+  },
+  "note": "RAW features + SimpleImputer(median) + StandardScaler; TSCV=3; threshold sweep 0.20–0.80; global threshold dùng median; ctx_thresholds nếu features hỗ trợ."
+}
